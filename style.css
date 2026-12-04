@@ -130,7 +130,13 @@ header {
 
 .about p {
     max-width: 750px;
-    margin: auto;
+    margin: 0 auto;
+    text-align: center;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #666;
+    font-weight: 400;
 }
 
 /* PACKAGES */
